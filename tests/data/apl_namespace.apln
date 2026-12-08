@@ -1,0 +1,14 @@
+⍝ 14 lines 8 code 3 comments 3 blanks
+:Namespace Greeting
+
+    ⍝ Returns a greeting for the name ⍵
+    Hello←{
+        'Hello, ',⍵,'!' ⍝ this line isn't a comment
+    }
+
+    Lamp←{
+        ⍝ The ⍝ inside the string is code
+        '⍝ isn''t a comment here'
+    }
+
+:EndNamespace

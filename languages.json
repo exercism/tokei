@@ -36,7 +36,7 @@
     "Apl": {
       "name": "APL",
       "line_comment": ["⍝"],
-      "extensions": ["apl", "aplf", "apls"],
+      "extensions": ["apl", "aplc", "aplf", "apli", "apln", "aplo", "apls", "dyalog"],
       "quotes": [["'", "'"]]
     },
     "Arduino": {
